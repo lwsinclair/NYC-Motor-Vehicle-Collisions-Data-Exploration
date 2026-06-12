@@ -1,0 +1,20 @@
+{
+    "_captured_at": "2026-06-12T19:55:00Z",
+    "_captured_run_id": "r_019ebd69fbf173728e07da18d54d08b7",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: Wrote gp_try_crash_count (5 rows, 2 columns).",
+        "NOTE: PROC PRINT completed: 5 observations printed"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "output_contains": [],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

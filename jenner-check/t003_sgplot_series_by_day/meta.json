@@ -1,0 +1,8 @@
+{
+    "bundle": "t003_sgplot_series_by_day",
+    "source_file": "Project SAS code summary.sas",
+    "source_blob_sha": "983bc5c2d371a61bc4cc3e6b626a685fa9c110a6",
+    "source_commit": "4ee9cc801c3de3ee0ed20fc51e99259dc8241074",
+    "tier": "real_data",
+    "notes": "PROC SGPLOT series plot of daily collision counts for 2019 (the VehicleTimeLineByDay timeline). Mock daily counts stand in for the aggregated source."
+}

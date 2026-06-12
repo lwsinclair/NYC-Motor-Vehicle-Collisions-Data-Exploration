@@ -1,0 +1,8 @@
+{
+    "bundle": "t004_sgplot_vbar_by_year",
+    "source_file": "Project SAS code summary.sas",
+    "source_blob_sha": "983bc5c2d371a61bc4cc3e6b626a685fa9c110a6",
+    "source_commit": "4ee9cc801c3de3ee0ed20fc51e99259dc8241074",
+    "tier": "real_data",
+    "notes": "PROC SGPLOT clustered vertical bar of vehicles-per-crash grouped by year, with data labels. Mock crash-count rows stand in for try_crash_count."
+}

@@ -1,0 +1,8 @@
+{
+    "bundle": "t002_multi_vehicle_sql_join",
+    "source_file": "Project SAS code summary.sas",
+    "source_blob_sha": "983bc5c2d371a61bc4cc3e6b626a685fa9c110a6",
+    "source_commit": "4ee9cc801c3de3ee0ed20fc51e99259dc8241074",
+    "tier": "real_data",
+    "notes": "PROC SQL inner join of the 2019 multi-vehicle collision subset against a per-vehicle feed, keeping the analysis columns, then a COUNT(*) GROUP BY collision id. Mock collision and vehicle tables stand in for the imported XLSX/JSON sources."
+}

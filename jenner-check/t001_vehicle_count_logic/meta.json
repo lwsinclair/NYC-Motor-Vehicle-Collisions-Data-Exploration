@@ -1,0 +1,8 @@
+{
+    "bundle": "t001_vehicle_count_logic",
+    "source_file": "Project SAS code summary.sas",
+    "source_blob_sha": "983bc5c2d371a61bc4cc3e6b626a685fa9c110a6",
+    "source_commit": "4ee9cc801c3de3ee0ed20fc51e99259dc8241074",
+    "tier": "real_data",
+    "notes": "Vehicle-count preprocessing: each contributing_vehicle_* / vehicle_type_* slot is reduced to a 0/1 presence flag, the two slot families are summed, and vehicle_num is the max of the two sums. Mock crash rows (DSD datalines with genuinely-blank slots) stand in for the imported collisions feed."
+}

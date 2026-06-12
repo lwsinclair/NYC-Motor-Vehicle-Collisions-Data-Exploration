@@ -1,0 +1,20 @@
+{
+    "_captured_at": "2026-06-12T19:55:00Z",
+    "_captured_run_id": "r_019ebd6a079d74d3801800d37d626faf",
+    "_captured_from": "https://api.jenneranalytics.com/v1/run",
+    "status": "ok",
+    "exit_code": 0,
+    "log_contains": [
+        "NOTE: PROC SGPLOT",
+        "ods_output/sgplot"
+    ],
+    "log_does_not_contain": [
+        "ERROR:",
+        "[JENNER-ERROR"
+    ],
+    "output_contains": [],
+    "diagnostics": {
+        "parse_warnings": [],
+        "runtime_warnings": []
+    }
+}

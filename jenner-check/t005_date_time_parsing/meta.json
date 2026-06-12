@@ -1,0 +1,8 @@
+{
+    "bundle": "t005_date_time_parsing",
+    "source_file": "Project SAS code summary.sas",
+    "source_blob_sha": "983bc5c2d371a61bc4cc3e6b626a685fa9c110a6",
+    "source_commit": "4ee9cc801c3de3ee0ed20fc51e99259dc8241074",
+    "tier": "real_data",
+    "notes": "DATA step date/time parsing: INPUT of an HH:MM time and character injury counts, then a SAS date built from a YYYY-MM-DD string via SUBSTR + CATS + INPUT(...,MMDDYY10.), and HOUR() of the parsed time. Mock raw rows stand in for the JSON feed."
+}

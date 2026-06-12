@@ -1,0 +1,40 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA raw_crash
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote raw_crash (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA crash_typed
+
+
+NOTE: Read 4 rows from raw_crash.
+NOTE: Wrote crash_typed (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA crash_dated
+
+
+NOTE: Read 4 rows from crash_typed.
+NOTE: Wrote crash_dated (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA crash_hour
+
+
+NOTE: Read 4 rows from crash_dated.
+NOTE: Wrote crash_hour (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=crash_hour
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables

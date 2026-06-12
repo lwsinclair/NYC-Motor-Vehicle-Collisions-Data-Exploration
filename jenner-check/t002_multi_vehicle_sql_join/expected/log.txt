@@ -1,0 +1,50 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA multi_collision2019
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote multi_collision2019 (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vehicle_2019
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote vehicle_2019 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table multi_vehicle_collision_2019 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=multi_vehicle_collision_2019
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 6 rows from multi_vehicle_collision_2019.
+NOTE: Wrote multi_vehicle_collision_2019 (6 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA multi_vehicle_collision_2019
+
+
+NOTE: Read 6 rows from multi_vehicle_collision_2019.
+NOTE: Wrote multi_vehicle_collision_2019 (6 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=multi_vehicle_collision_2019
+
+NOTE: PROC PRINT completed: 6 observations printed, 10 variables
+NOTE: PROC SQL 
+
+NOTE: Table collisions_by_id created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=collisions_by_id
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
